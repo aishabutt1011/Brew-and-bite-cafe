@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Cache-Control"
+      content="no-cache, no-store, must-revalidate"
+    />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>Brew and Bites — Order Online</title>
+    <link rel="stylesheet" href="styling.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    
+      <header class="site-header card header-glass">
+      <a href="index.html" class="logo">
+        <img
+          src="cafe2.png"
+          alt="Logo"
+        />
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link ">
+          <span class="nav-icon">🏠</span> Home
+        </a>
+        <a href="menu.html" class="nav-link">
+          <span class="nav-icon">☕</span> Menu
+        </a>
+        <a href="order.html" class="nav-link active">
+          <span class="nav-icon">🛒</span> Order Now
+        </a>
+        <a href="contact.html" class="nav-link">
+          <span class="nav-icon">📞</span> Contact
+        </a>
+      </nav>
+
+      <div class="header-buttons">
+        <a href="Login.html"
+          ><button class="btn btn-ghost theme-toggle">Login</button></a
+        >
+        <a href="Sign Up.html"
+          ><button class="btn btn-ghost theme-toggle">Signup</button></a
+        >
+      </div>
+    </header>
+
+
+      <main>
+        <section style="background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(order.png) no-repeat center center/cover;" class="section-header contact-header panel">
+          <div class="hero-content">
+          <h2>🛒 Order for Quick Pickup</h2>
+          <p class="lead">
+            Select your items and skip the line!
+          </p>
+          </div>
+        </section>
+        <div class="wrap">
+
+        <section class="order-card card panel">
+          <div class="grid-2">
+            <div class="menu-selection">
+              <div class="menu-category">
+                <h3>Beverages</h3>
+                <div class="order-item">
+                  <span>Latte ($4.50)</span>
+                  <button class="btn btn-primary btn-small" data-item="latte">
+                    Add <i class="fas fa-plus"></i>
+                  </button>
+                </div>
+                <div class="order-item">
+                  <span>Cappuccino ($4.00)</span>
+                  <button
+                    class="btn btn-primary btn-small"
+                    data-item="cappuccino"
+                  >
+                    Add <i class="fas fa-plus"></i>
+                  </button>
+                </div>
+                <div class="order-item">
+                  <span>Chai Latte ($4.75)</span>
+                  <button class="btn btn-primary btn-small" data-item="chai">
+                    Add <i class="fas fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="menu-category">
+                <h3>Baked Goods</h3>
+                <div class="order-item">
+                  <span>Croissant ($3.00)</span>
+                  <button
+                    class="btn btn-primary btn-small"
+                    data-item="croissant"
+                  >
+                    Add <i class="fas fa-plus"></i>
+                  </button>
+                </div>
+                <div class="order-item">
+                  <span>Blueberry Muffin ($3.50)</span>
+                  <button class="btn btn-primary btn-small" data-item="muffin">
+                    Add <i class="fas fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="cart-summary card">
+              <h3>Your Cart (<span id="cartCount">0</span> items)</h3>
+              <div id="cartItems">
+                <p>Your cart is empty.</p>
+              </div>
+              <div class="cart-total">
+                <strong>Total: $<span id="cartTotal">0.00</span></strong>
+              </div>
+              <button class="btn btn-checkout" >
+                <i class="fas fa-credit-card"></i> Proceed to Checkout
+              </button>
+            </div>
+          </div>
+        </section>
+        </div>
+      </main>
+
+      <footer class="footer panel">
+        <div class="footer-container">
+          <div class="footer-brand">
+            <a href="index.html" class="logo">
+          
+            <img src="cafe2.png" alt="Logo" style="width: 50%; border-radius: 100%;"  />
+        
+        </a>
+        <br>
+            <p>
+              Your local spot for the finest coffee and delicious homemade
+              treats.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="order.html">Order Online</a></li>
+              <li><a href="contact.html">Our Location</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-contact">
+            <h3>Say Hello</h3>
+            <p><i class="fas fa-envelope"></i> Hello@BrewandBites.com</p>
+            <div class="social-icons">
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                aria-label="Facebook"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="tel:123-456-7890" target="_blank" aria-label="Call Us"
+                ><i class="fas fa-phone"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          © 2025 Brew and Bites Cafe. All rights reserved.
+        </div>
+      </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,787 @@
+/*
+  Brew and Bites Cafe Advanced Styling
+  ---
+  A modern, clean layout for a cafe website.
+*/
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600;700&display=swap");
+
+:root {
+  /* Color Palette - Earthy and Warm */
+  --color-primary: #8b4513; /* Saddle Brown - Deep Coffee */
+  --color-secondary: #f4a261; /* Sandy Brown - Warm Accent */
+  --color-text: #2c2c2c;
+  --color-text-light: #5e5e5e;
+  --color-background-light: #f7f3f0; /* Off-White/Cream */
+  --color-card-bg: #ffffff;
+  --color-header-glass: rgba(255, 255, 255, 0.9);
+
+  /* Typography */
+  --font-family-title: "Playfair Display", serif;
+  --font-family-body: "Inter", sans-serif;
+  --border-radius-card: 12px;
+  --padding-default: 20px;
+}
+
+/* Base Reset & Typography */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family-body);
+  color: var(--color-text);
+  background-color: var(--color-background-light);
+  line-height: 1.6;
+  padding-top: 80px; /* Space for fixed header */
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-family-title);
+  color: var(--color-primary);
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 2.5em;
+  text-align: center;
+}
+
+.lead {
+  font-size: 1.2em;
+  color: var(--color-text-light);
+}
+
+.wrap {
+  margin-top: 0;
+  max-width: 1200px; /* Thoda kam kiya taki desktop par bhi behtar dikhe */
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 15px;
+}
+
+/* Header & Navigation */
+
+.header-buttons {
+  display: flex;
+  gap: 5px; /* Space between buttons */
+}
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px var(--padding-default);
+  background-color: var(--color-header-glass);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+
+  /* display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 22px;
+  color: #095564;
+  text-decoration: none; */
+}
+
+img {
+  height: auto;
+  width: 20%;
+  vertical-align: middle;
+  border-radius: 25px;
+}
+
+/* .logo-gradient {
+  background: var(--color-primary);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-weight: 900;
+  
+  font-size: 1.5em;
+} */
+
+.logo h1 {
+  font-family: var(--font-family-title);
+  margin: 0;
+  line-height: 1;
+}
+
+.logo .sub {
+  font-size: 0.8em;
+  font-weight: 300;
+  margin-top: -3px;
+  color: var(--color-text-light);
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--color-text);
+  padding: 8px 15px;
+  margin: 0 5px;
+  border-radius: 4px;
+  transition: background-color 0.3s, color 0.3s;
+  font-weight: 600;
+}
+
+.nav a:hover {
+  background-color: var(--color-secondary);
+  color: white;
+}
+
+.nav a.active {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+/* Utility & Structure */
+.panel {
+  margin-bottom: 40px;
+}
+
+.hero {
+  height: 500px;
+  width: 100%;
+  padding: var(--space-2xl) var(--space-xl);
+  text-align: left;
+  position: sticky;
+  transition: var(--transition);
+  margin-top: auto;
+}
+.hero-content1 {
+  /* font-size: var(--font-size-4xl); */
+  /* font-weight: 800; */
+  margin-bottom: var(--space-md);
+  color: var(--text);
+  display: flex;
+  gap: 1%;
+  justify-content: center;
+}
+/* Feature grid */
+.card1 {
+  height: 480px;
+  background: #ffffff;
+  /* background: #fff; */
+  border-radius: 8px;
+
+  padding-top: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+
+  margin-bottom: 20px;
+  overflow: hidden;
+  width: 500px;
+}
+.card1:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+.card-image {
+  position: relative;
+  height: 30em;
+  background-size: cover;
+  background-position: center;
+}
+.card-image div {
+  height: 100%;
+  width: 100%;
+  color: white;
+  justify-content: space-between;
+}
+
+.card-image div h2 {
+  font-size: 1.8em;
+  position: absolute;
+  bottom: 100px;
+  left: 15px;
+  margin: 0;
+  padding: 10px 15px;
+  color: white;
+
+}
+.card-image div p {
+  position: absolute;
+  bottom:25px;
+  left: 15px;
+  margin: 0;
+  padding: 10px 15px;
+  color: white;
+
+}
+
+/* .card-content {
+  color: var(--text);
+  padding: 15px;
+}
+.card-content h3 {
+  margin-top: 0;
+} */
+
+.card {
+  background-color: var(--color-card-bg);
+  border-radius: var(--border-radius-card);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.card.pad {
+  padding: var(--padding-default);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Buttons */
+.btn {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, transform 0.2s;
+  margin: 0;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #4b2304;
+  transform: translateY(-2px);
+  color: white;
+}
+
+.btn-ghost {
+  background-color: var(--color-primary);
+  color: white;
+  border: 2px solid var(--color-primary);
+}
+.btn-ghost:hover {
+  background-color: #4b2304;
+  color: white;
+  transform: translateY(-2px);
+}
+.btn-large {
+  padding: 15px 30px;
+    width: 100%;
+  background-color: var(--color-secondary);
+  color: black
+}
+
+.btn-large:hover {
+  transform: translateY(-2px);
+  background-color:  #f09042;
+  color: black;
+}
+/* Home Page Hero Section */
+
+.hero-content {
+  max-width: 70%;
+  color: white;
+  margin: 0 auto;
+}
+
+.hero-content h2 {
+  color: white;
+  font-size: 3em;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.hero-content p.lead {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 30px;
+}
+
+/* --- MENU PAGE SPECIFIC STYLES --- */
+.section-header {
+  height: auto;
+  width: 100%;
+
+  border-radius: var(--border-radius-card);
+  padding: 80px 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-list-container {
+  padding: 20px;
+}
+
+.menu-category {
+  margin-bottom: 40px;
+  border-left: 5px solid var(--color-secondary);
+  padding-left: 20px;
+}
+
+.menu-category h3 {
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  color: var(--color-primary);
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 15px;
+  padding-bottom: 5px;
+  border-bottom: 1px dashed #ccc;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-info strong {
+  font-size: 1.1em;
+  font-weight: 600;
+}
+
+.item-info span {
+  font-size: 0.9em;
+  color: var(--color-text-light);
+}
+
+.item-price {
+  font-family: var(--font-family-title);
+  font-weight: 700;
+  color: var(--color-primary);
+  font-size: 1.2em;
+}
+
+/* --- ORDER PAGE SPECIFIC STYLES --- */
+.order-card {
+  padding: 40px;
+}
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-summary {
+  position: sticky;
+  top: 100px; /* Account for fixed header */
+  padding: 25px;
+  border: 1px solid var(--color-secondary);
+  background-color: #fffaf7; /* Light background for cart */
+}
+
+.cart-summary h3 {
+  border-bottom: 2px solid var(--color-primary);
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.cart-total {
+  padding: 15px 0;
+  border-top: 1px solid #ccc;
+  margin-top: 15px;
+  font-size: 1.2em;
+}
+
+.btn-checkout {
+  width: 100%;
+  background-color: var(--color-secondary);
+  color: black;
+  margin-top: 15px;
+}
+.btn-checkout:hover {
+  transform: translateY(-2px);
+  background-color:  #f09042;
+  
+}
+
+/* Clear Cart Button Styles */
+.clear-cart-btn {
+    background-color: var(--color-primary) !important;
+    color: white !important;
+    border: none !important;
+    padding: 10px 15px !important;
+    border-radius: 6px !important;
+    cursor: pointer !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+    margin-top: 10px !important;
+    width: 100% !important;
+}
+
+.clear-cart-btn:hover {
+    background-color: #4b2304 !important;
+    transform: translateY(-2px) !important;
+}
+
+.clear-cart-btn:active {
+    transform: translateY(0) !important;
+}
+
+/* --- CONTACT PAGE SPECIFIC STYLES --- */
+.contact-section {
+  padding: 40px 0;
+}
+.contact-info {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 40px;
+  border-radius: var(--border-radius-card);
+}
+.contact-info h3 {
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+.contact-detail {
+  margin-bottom: 15px;
+}
+.contact-detail i {
+  margin-right: 10px;
+}
+
+/* Form Styles */
+.modern-form {
+  padding: 40px;
+}
+.modern-input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 5px;
+  font-family: var(--font-family-body);
+}
+
+.form-vertical .input-group {
+  margin-bottom: 20px;
+}
+
+.btn-contact {
+  background-color: var(--color-secondary);
+  color: var(--color-text);
+  width: 100%;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 40px 0 20px;
+  margin-top: 60px;
+  width: 100%;
+  height: auto;
+}
+
+.footer-container {
+  width: 90%;
+  display: flex;
+  justify-content: space-around;
+  padding: 0 var(--padding-default);
+}
+
+.footer-brand,
+.footer-links,
+.footer-contact {
+  max-width: 300px;
+}
+
+.footer-links h3 {
+  margin-bottom: 15px;
+  color: white;
+}
+
+.footer-links ul {
+  list-style: square;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+}
+.footer-links a:hover {
+  color: white;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 2em;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 20px;
+  font-size: 0.9em;
+}
+
+/* --- Media Queries for Responsiveness --- */
+
+/* Tablet and Mobile (Up to 768px) */
+@media (max-width: 768px) {
+  /* General Layout Adjustments */
+  .wrap {
+    padding: 0 10px;
+  }
+  h2 {
+    font-size: 2em; /* Smaller headings on mobile */
+  }
+  .lead {
+    font-size: 1em;
+  }
+
+  /* Header & Navigation */
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+    position: static;
+    padding-top: 15px;
+  }
+  body {
+    padding-top: 0;
+  }
+  .nav {
+    margin-top: 10px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+  .nav a {
+    padding: 8px 10px;
+    flex-grow: 1;
+    text-align: center;
+    font-size: 0.9em;
+    margin: 4px;
+  }
+  .header-buttons {
+    width: 100%;
+    justify-content: space-around;
+    margin-top: 10px;
+  }
+
+  /* Grid Layouts */
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .feature-item {
+    text-align: center;
+  }
+
+  /* Hero/Section Header (All Pages) */
+  .section-header {
+    padding: 40px 20px; /* Further reduced padding */
+    text-align: center;
+  }
+  .hero-content {
+    max-width: 95%; /* More width for mobile */
+  }
+  .hero-content h2 {
+    font-size: 2em; /* Smaller hero heading */
+    line-height: 1.2;
+  }
+
+  /* Home Page Cards (hero-content1) - IMPORTANT FIX */
+  .hero-content1 {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+  .card1 {
+    width: 100% !important; /* Force full width */
+    height: auto;
+    margin: 0 auto 20px auto; /* Center align */
+    max-width: 400px; /* Limit maximum width */
+  }
+  .card-image {
+    height: 250px; /* Fixed height for consistency */
+  }
+  .card-image div h2,
+  .card-image div p {
+    left: 10px;
+    right: 10px;
+    padding: 8px 12px;
+    text-align: left;
+    background: rgba(0, 0, 0, 0.6); /* Better text readability */
+    border-radius: 4px;
+  }
+  .card-image div h2 {
+    bottom: 70px;
+    font-size: 1.4em;
+  }
+  .card-image div p {
+    bottom: 20px;
+    font-size: 0.9em;
+    line-height: 1.3;
+  }
+
+  /* Order Page Specific */
+  .order-card {
+    padding: 20px;
+  }
+  .cart-summary {
+    position: static;
+    margin-top: 20px;
+    order: -1; /* Cart summary ko upar le aao */
+  }
+  
+  /* Order page grid fix */
+  .menu-selection {
+    order: 2;
+  }
+
+  /* Contact Page Specific */
+  .contact-info {
+    padding: 25px 20px;
+  }
+  .modern-form {
+    padding: 20px 15px;
+  }
+
+  /* Buttons mobile optimization */
+  .btn {
+    padding: 12px 20px;
+    font-size: 0.9em;
+  }
+  
+  .btn-large {
+    padding: 14px 25px;
+    font-size: 1em;
+  }
+
+  /* Footer */
+  .footer-container {
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+    padding: 0 15px;
+    text-align: center;
+  }
+  
+  .footer-brand img {
+    width: 40% !important; /* Logo size adjust */
+  }
+}
+/* Extra Small Devices (e.g., small phones up to 480px) */
+@media (max-width: 480px) {
+  /* Further adjustment to navigation for very small screens */
+  .nav {
+    flex-direction: column;
+  }
+  .nav a {
+    margin: 3px 0;
+    padding: 10px 5px;
+    font-size: 0.85em;
+  }
+  
+  .header-buttons {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .header-buttons .btn {
+    width: 100%;
+  }
+
+  /* Smaller text for very small screens */
+  h2 {
+    font-size: 1.8em;
+  }
+  
+  .hero-content h2 {
+    font-size: 1.8em;
+  }
+  
+  .section-header {
+    padding: 30px 15px;
+  }
+  
+  /* Card images smaller height */
+  .card-image {
+    height: 200px;
+  }
+  
+  .card-image div h2 {
+    font-size: 1.2em;
+    bottom: 60px;
+  }
+  
+  .card-image div p {
+    font-size: 0.8em;
+    bottom: 15px;
+  }
+  
+  /* Order page items spacing */
+  .order-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .order-item button {
+    align-self: flex-end;
+  }
+}
+
+/* Very Small Screens (up to 320px) */
+@media (max-width: 320px) {
+  .nav a {
+    font-size: 0.8em;
+    padding: 8px 3px;
+  }
+  
+  .hero-content h2 {
+    font-size: 1.6em;
+  }
+  
+  .card-image {
+    height: 180px;
+  }
+}
